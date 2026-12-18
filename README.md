@@ -9,7 +9,7 @@ Apple Silicon（Mシリーズ）・macOS 13以降向けのシンプルなアプ�
 `LocalLauncher-mac-arm64.zip`を取得し、展開した`LocalLauncher.app`を自分の
 Applicationsフォルダへ配置して開く。Xcode・ビルド・GitHubログインは不要。
 
-Dockのアイコンを右クリックし「オプション → Dockに追加」で固定できる。
+v0.4.1以降はDockに出ず、メニューバーに常駐する。Command Spaceかメニューバーのアイコンから呼び出す。
 ログイン時の起動はmacOSの「システム設定 → 一般 → ログイン項目」で追加する。
 
 ## 機能
